@@ -21,3 +21,18 @@ API para uma empresa de venda de doces e salgados.
 | GET | /produtos | Listar |
 | GET | /produtos/{id} | Buscar por id |
 | PATCH | /produtos/{id}/desativar | Desativar |
+
+## Exemplo de cadastro
+`POST /produtos`
+
+```json
+{
+  "nomeProduto": "Coxinha",
+  "descricao": "Coxinha de frango",
+  "categoriaProduto": "SALGADOS",
+  "precoUnidade": 6.50,
+  "estoque": 30
+}
+```
+
+Categorias aceitas: `DOCES` e `SALGADOS`.
